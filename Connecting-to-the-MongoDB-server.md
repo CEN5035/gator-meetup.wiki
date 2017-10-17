@@ -17,5 +17,6 @@ For viewing/editing the database the MongoDB Compass GUI client can be used. The
   
 ### Configuring the Compass client  
 To configure compass, you can refer the below link  
-    https://docs.atlas.mongodb.com/compass-connection/?_ga=2.41567973.630135486.1508200572-1866422487.1506116199#select-connect-with-mongodb-compass
+    https://docs.atlas.mongodb.com/compass-connection/?_ga=2.41567973.630135486.1508200572-1866422487.1506116199#select-connect-with-mongodb-compass  
+Note: Only the host-name, user-name & password are mandatory
 
