@@ -11,7 +11,7 @@ There is an option  to cancel the changes through cancel button, when clicked it
 
 Technical details
 
-Method **getUser This method will be called at the time of page loading and will fetch all the details of the user based on user id and will return a JSON object. This JSON object is passed to UI logic for display purposes
+Method getUser This method will be called at the time of page loading and will fetch all the details of the user based on user id and will return a JSON object. This JSON object is passed to UI logic for display purposes
 
 Method UpdateDetails This method will be used to update the user made changes on the MongoDb 
 
