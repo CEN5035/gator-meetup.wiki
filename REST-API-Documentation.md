@@ -1,7 +1,7 @@
 # Index
-1. [Search Meetups](Search-meetups)
-2. [Create Meetup](Create-meetup)
-3. [Get all Meetups](Get-meetups)
+1. [Search Meetups](#search-meetups)
+2. [Create Meetup](#create-meetup)
+3. [Get all Meetups](#get-meetups)
 
 # API Documenation
 ## Search meetups
