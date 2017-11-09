@@ -1,5 +1,5 @@
 # Table Index
-1. [meetup](#Meetup-Table)
+1. [meetup](#meetup-table)
 
 ## Meetup Table
 Table Name: `meetup`  
