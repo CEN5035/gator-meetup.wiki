@@ -1,5 +1,5 @@
 Welcome to the gator-meetup wiki!  
 ## Index  
-1. [Connecting to the MongoDB server](https://github.com/CEN5035/gator-meetup/wiki/Connecting-to-the-MongoDB-server)  
-2. [REST API Documentation](REST-API-Documentation)
-3. [Database Schema](Database-Schema)
+1. [REST API Documentation](REST-API-Documentation)
+2. [Database Schema](Database-Schema)
+3. [Connecting to the MongoDB server](Connecting-to-the-MongoDB-server)  
