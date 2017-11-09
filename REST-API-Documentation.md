@@ -1,0 +1,47 @@
+# Index
+1. [Search Meetups](Search-meetups)
+2. [Create Meetup](Create-meetup)
+3. [Get all Meetups](Get-meetups)
+
+# API Documenation
+## Search meetups
+##### Endpoint
+    /searchMeetups
+##### Method
+    GET
+###### Fields
+|Key     | Description                         | Type   | Required |
+|---     | -----------                         | :---:  | :------: |
+| search | Search text matched with meetupName | String | Yes      | 
+##### Response
+Status codes: `200,501`  
+Example:  
+`code: 200 OK`  
+
+    {"status":200,"data":[{"_id":"5a02961ceceb1a46a9825375","location":"Gainesville","agenda":"Angular 4","meetupName":"Angular meeting","thumbUrl":"http://poracaso.com/wp-content/uploads/2017/04/George-meetup.jpg","description":"Test description","coordinates":[29.6189168,-82.3728802],"meetupOwner":"Venkat"}],"message":null}
+    
+## Create meetup
+##### Endpoint
+    /postMeetup
+##### Method
+    POST
+###### Fields
+
+##### Response
+Status codes: `200,501`  
+Example:  
+`code: 200 OK`  
+ 
+    {"status":200,"data":{"n":1,"opTime":{"ts":"6486328407205347335","t":2},"electionId":"7fffffff0000000000000002","ok":1},"message":null}
+
+## Get meetups
+##### Endpoint
+    /getMeetups
+##### Method
+    GET
+##### Response
+Status codes: `200,501`  
+Example:  
+`code: 200 OK`    
+ 
+    {"status":200,"data":[{"_id":"5a01f685188a2d090ce54193","location":"Gainesville","agenda":"dsfsdf","thumbUrl":"https://tctechcrunch2011.files.wordpress.com/2013/12/tc-meetups1.png","count":"400","meetupName":"sfsdfdsf","description":"jkjk","coordinates":[29.6217008,-82.3727242],"meetupOwner":"Venkat"},{"_id":"5a028f7f8e1f011438e9acf2","location":"Gainesville","agenda":"sdjsidsa","thumbUrl":"http://quantifiedself.com/wp-content/uploads/2017/04/600_459142880.jpeg","count":"600","description":"lorem impsum dimsim","meetupName":"Magnicia","meetupOwner":"Venkat","coorinates":["55.95","65.36"]},{"_id":"5a02950d340bf041b9b36869","meetupName":"sPostaman meetup","meetupOwner":"Kartikk","thumbUrl":"http://willvideoforfood.com/wp-content/uploads/2011/07/nalts017.jpg","count":"350"}],"message":null}
