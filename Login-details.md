@@ -1,15 +1,15 @@
 ## Index
-1. [Description](#desc)  
-2. [API Calls](#API)  
-3. [Data Base Details](#table)  
-4. [User Manual](#UserManual)  
-5. [Packages Used](#packages)
+1. [Description](#Description)  
+2. [API Calls](#API Calls)  
+3. [Data Base Details](#Data Base Details)  
+4. [User Manual](#User Manual)  
+5. [Packages Used](#Packages Used)
 
-##desc
+##Description
 
 This page enables the user to login to the Gator MeetUp Page
 
-## API
+##API Calls
 
 This is a POST method which tests for user name and password and redirects to the gator meetup page upon login
 ##### Endpoint
@@ -27,7 +27,7 @@ Example:
 `code: 200 OK`   
 
 
-##table
+##Data Base Details
 Table Name: `users`  
 #### Table structure  
 
@@ -40,12 +40,12 @@ Table Name: `users`
 
 
 
-##UserManual
+##User Manual
  
 1. Input `User Email Address` and `Password` minimum of 6 length.
 2. Click on <kbd> Login </login> Button
 
-#packages
+#Packages Used
 #### JSON Web Token  
 
 In order to transport the password securely from the forms  to backend  Jsonwebtoken for auth token  is being used
