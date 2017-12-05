@@ -4,11 +4,11 @@
 3. [Data Base Details](#Tables)  
 4. [Packages Used](#Packages)
 
-## Description
+##Description
 
 This is a UUID API used to generate 
 
-## API
+##API
 
 
 This API call will be called internally to generate a random token that has properties like expiry date, used etc. This token is sent to to the user mail in the form of String attached to URL in GET request.
@@ -30,7 +30,7 @@ Example:
 `code: 200 OK`   
 
 
-## Tables
+##Tables
 Table Name: `users`  
 #### Table structure  
 |Key          | Description                          | Type     | Required |
@@ -73,12 +73,12 @@ Table Name: `users`
 
 
 
-## Packages Used
+##Packages Used
 #### UDDI V4 is a module for Node.js applications to generate an unique random ID and set properties to it
 
 
 
-## Installation
+##Installation
 ##### npm install uuid
 
 More information can be obtained from https://www.npmjs.com/package/node-uuid-v4
