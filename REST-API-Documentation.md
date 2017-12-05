@@ -5,6 +5,8 @@
 * [Search Nearby Meetup](#search-nearby-meetups)
 * [Get Meetup Details](#get-meetup-details)
 * [Signup](#signup)
+* [Login](#login)
+* [Forgot Password](#forgot)
 
 # API Documenation
 ## Search meetups
@@ -100,11 +102,39 @@ Example:
 | name        | User name                                                       | String     | Yes      | 
 | email       | Email Id of user                                                | String     | Yes      | 
 | hometown    | hometown of user                                                | String     | Yes      | 
-| language    | user language                                                   | String     | Yes      | 
+| language    | language preferences of user                                                   | String     | Yes      | 
 | birthday    | date of birth of user                                           | String     | Yes      | 
-| gender      | user gender                                                     | String     | Yes      | 
-| password    | password in plain text                                          | String     | Yes      | 
+| gender      | user's gender                                                     | String     | Yes      | 
+| password    | user's password                                          | String     | Yes      | 
 ##### Response
-Status codes: `200,501`  
+Status codes: `200,400,501`  
 Example:  
-`code: 200 OK`    
+`code: 200 OK`  
+## Login
+##### Endpoint
+    /users/login
+##### Method
+    GET  
+###### Fields  
+|Key          | Description                                                     | Type       | Required |
+|---          | -----------                                                     | :---:      | :------: |
+| email       | Email Id of user                                                | String     | Yes      | 
+| password    | User's password                                          | String     | Yes      | 
+##### Response
+Status codes: `200,400,501`  
+Example:  
+`code: 200 OK`   
+
+## Forgot Password
+##### Endpoint
+    /users/forgot
+##### Method
+    POST  
+###### Fields  
+|Key          | Description                                                     | Type       | Required |
+|---          | -----------                                                     | :---:      | :------: |
+| email       | Email Id of user                                                | String     | Yes      |  
+##### Response
+Status codes: `200,400,501`  
+Example:  
+`code: 200 OK`   
