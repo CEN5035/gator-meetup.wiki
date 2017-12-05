@@ -6,7 +6,7 @@
 
 # bcrypt
 
-##Description
+## Description
 
 This API or package is used to protect the password to be stored in Database. It uses hash functions to encrypt and to decrypt
 It  incorporating a salt to protect against rainbow table attacks, bcrypt is an adaptive function.
@@ -31,7 +31,7 @@ This bycrypt API is used in our project in order to store the passwords in Mongo
 
  ## Code Snippet
  
- ##/users/signup
+ ## /users/signup
   bcrypt.genSalt(10, function (err, salt) {
                         bcrypt.hash(password, salt, function (err, hash) {
 
