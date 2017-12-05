@@ -4,6 +4,7 @@
 * [Get all Meetups](#get-meetups)
 * [Search Nearby Meetup](#search-nearby-meetups)
 * [Get Meetup Details](#get-meetup-details)
+* [Signup](#signup)
 
 # API Documenation
 ## Search meetups
