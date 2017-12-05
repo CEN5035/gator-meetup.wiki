@@ -52,4 +52,4 @@ In order to transport the password securely from the forms  to backend  Jsonwebt
 
 JSON Web Token (JWT) is an open standard (RFC 7519) that defines a compact and self-contained way for securely transmitting information between parties as a JSON object. This information can be verified and trusted because it is digitally signed. JWTs can be signed using a secret (with the HMAC algorithm) or a public/private key pair using RSA.
  
-More information can be obtained from [link]https://jwt.io/introduction/![](file:///C:/Users/Dell/Desktop/images/)
+More information can be obtained from [link]https://jwt.io/introduction/
