@@ -1,10 +1,10 @@
 ## Packages and API used
-1. [Description](## Description)  
-2. [Installation](## Installation)  
-3. [API calls using the Package](## API calls using the Package)  
+1. [Description](##Description)  
+2. [Installation](##Installation)  
+3. [API calls using the Package](##API calls using the Package)  
 4. [Code Snippet](##Code Snippet)
-5.[Database Insertion](##Database Insertion)
-6.[Reference](## Reference)
+5. [Database Insertion](##Database Insertion)
+6. [Reference](##Reference)
 
 # bcrypt
 
