@@ -1,7 +1,7 @@
 # Table Index
 1. [meetup](#meetup-table)
 2. [users](#users-table)
-3. [token](#token-table)
+3. [tokens](#token-table)
 
 ## Meetup Table
 Table Name: `meetup`  
