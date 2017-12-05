@@ -8,6 +8,7 @@
 * [Login](#login)
 * [Forgot Password](#forgot)
 * [Setting Page](#setting)
+* [IsLogin] (#Checklogin)
 # API Documenation
 ## Search meetups
 ##### Endpoint
@@ -163,3 +164,18 @@ Userid U0018
     bio: 'this is bio',
     password: '$2a$10$6BPTfb.hZaaf.qm0ogCw1.UWuN4LX5WfrIkJQZKpdyfOFhevvLBje',
     userId: 'U0018' } ]
+## Is Login
+##### Endpoint
+    /users/islogin
+##### Method
+    POST  
+###### Fields  
+||Key          | Description                                                     | Type       | Required |
+|---          | -----------                                                     | :---:      | :------: |
+| email       | Email Id of user                                                | String     | Yes      | 
+| password    | User's password                                                 | String     | Yes      |                        | String     | Yes      |  
+##### Response
+Status codes: `200,400,501`  
+Example:  
+`code: 200 OK`   
+
