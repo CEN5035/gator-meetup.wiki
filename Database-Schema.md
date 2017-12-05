@@ -1,57 +1,37 @@
-## Index
-1. [Description](#desc)  
-2. [API Calls](#API)  
-3. [Data Base Details](#table)  
-4. [User Manual](#UserManual)  
-5. [Packages Used](#packages)
+# Table Index
+1. [meetup](#meetup-table)
+2. [users](#users-table)
 
-##desc
+## Meetup Table
+Table Name: `meetup`  
+#### Table structure  
+|Key          | Description                          | Type     | Required |
+|---          | -----------                          | :---:    | :------: |
+| meetupName  | Search text matched with meetupName  | String   | Yes      | 
+| meetupOwner | User name of event creator           | String   | Yes      | 
+| description | Event description                    | String   | No       | 
+| agenda      | Agenda for the event                 | String   | No       | 
+| locationDescription    | Location address                     | String   | Yes       | 
+| coordinates | Coordinates to the event (Lat, long) | Double[] | Yes       | 
+| thumbUrl    | Url for event thumbnail              | String   | No      | 
+| imagebase64    | Base64 encoded image data              | String   | No      | 
+| count       | Number of attendees so far           | Int32      | Yes      |  
+| meetupId       | System generated meetup ID           | Int32      | Yes      |  
 
-This page enables the user to login to the Gator MeetUp Page
-
-## API
-
-This is a POST method which tests for user name and password and redirects to the gator meetup page upon login
-##### Endpoint
-    /users/login
-##### Method
-    GET  
-###### Fields  
-|Key          | Description           | Type       | Required |
-|---          | -----------           | :---:      | :------: |
-| email       | Email Id of user      | String     | Yes      | 
-| password    | User's password       | String     | Yes      | 
-##### Response
-Status codes: `200,400,501`  
-Example:  
-`code: 200 OK`   
-
-
-##table
+## Users Table
 Table Name: `users`  
 #### Table structure  
 |Key          | Description                          | Type     | Required |
 |---          | -----------                          | :---:    | :------: |
+| name  | User Name  | String   | Yes      | 
+| email | Email ID of the user          | String   | Yes      | 
+| location | Current location of the user                    | String   | No       | 
+| hometown      | Hometown of the user                 | String   | No       | 
+| language    | Language preferences                     | String   | Yes       | 
+| birthday | Date of birth of user | String | Yes       | 
+| gender    | Gender of user              | String   | No      | 
+| bio       | Short biography about the user           | String      | No      | 
+| password       | Encrypted password           | String      | Yes      | 
 
-| email | Email ID of the user         				 | String   | Yes      | 
-
-| password       | Encrypted password                | String      | Yes      | 
 
 
-
-
-
-
-## UserManual
- 
-1. Input `User Email Address` and `Password` minimum of 6 length.
-2. Click on <kbd> Login </login> Button
-
-#packages
-#### JSON Web Token  
-
-In order to transport the password securely from the forms  to backend  Jsonwebtoken for auth token  is being used
-
-JSON Web Token (JWT) is an open standard (RFC 7519) that defines a compact and self-contained way for securely transmitting information between parties as a JSON object. This information can be verified and trusted because it is digitally signed. JWTs can be signed using a secret (with the HMAC algorithm) or a public/private key pair using RSA.
- 
-More information can be obtained from [link]https://jwt.io/introduction/
