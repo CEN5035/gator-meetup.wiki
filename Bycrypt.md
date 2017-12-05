@@ -48,12 +48,10 @@ This bycrypt API is used in our project in order to store the passwords in Mongo
 ### /users/reset/:token 							
   var salt = bcrypt.genSaltSync(10);
   newUser.password = bcrypt.hashSync(newUser.password, salt);
-## Reference
-More information can be obtained from https://www.npmjs.com/package/bcrypt
 
 
 
-##Database Insertion
+## Database Insertion
 birthday
 :
 "May 5, 1992"
@@ -69,3 +67,6 @@ password
 userId
 :
 "U2"
+
+## Reference
+More information can be obtained from https://www.npmjs.com/package/bcrypt
