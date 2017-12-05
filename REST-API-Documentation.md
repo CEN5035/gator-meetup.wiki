@@ -8,7 +8,7 @@
 * [Login](#login)
 * [Forgot Password](#forgot)
 * [Setting Page](#setting)
-* [IsLogin] (#Checklogin)
+* [Is Login] (#Checklogin)
 # API Documenation
 ## Search meetups
 ##### Endpoint
@@ -170,11 +170,11 @@ Userid U0018
 ##### Method
     POST  
 ###### Fields  
-||Key          | Description                                                     | Type       | Required |
+|Key          | Description                                                     | Type       | Required |
 |---          | -----------                                                     | :---:      | :------: |
 | email       | Email Id of user                                                | String     | Yes      | 
-| password    | User's password                                                 | String     | Yes      |                        | String     | Yes      |  
-##### Response
+| password    | User's password                                                 | String     | Yes      | 
+##### Response 
 Status codes: `200,400,501`  
 Example:  
 `code: 200 OK`   
