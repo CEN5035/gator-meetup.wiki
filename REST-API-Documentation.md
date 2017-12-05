@@ -8,7 +8,7 @@
 * [Login](#login)
 * [Forgot Password](#forgot)
 * [Setting Page](#setting)
-* [Is Login] (#Checklogin)
+* [Check Login](#logincheck)
 # API Documenation
 ## Search meetups
 ##### Endpoint
@@ -164,7 +164,7 @@ Userid U0018
     bio: 'this is bio',
     password: '$2a$10$6BPTfb.hZaaf.qm0ogCw1.UWuN4LX5WfrIkJQZKpdyfOFhevvLBje',
     userId: 'U0018' } ]
-## Is Login
+## Check Login
 ##### Endpoint
     /users/islogin
 ##### Method
