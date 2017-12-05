@@ -7,7 +7,7 @@
 * [Signup](#signup)
 * [Login](#login)
 * [Forgot Password](#forgot)
-* [Setting Page ](#setting)
+* [Setting Page](#setting)
 # API Documenation
 ## Search meetups
 ##### Endpoint
@@ -138,3 +138,28 @@ Example:
 Status codes: `200,400,501`  
 Example:  
 `code: 200 OK`   
+## Setting Page
+##### Endpoint
+    /updateData
+##### Method
+    POST  
+###### Fields  
+|Key          								| Description                                   | Type       | Required |
+|---          								| -----------                                   | :---:      | :------: |
+| Dynamic Value based on the edit link  feild     | New value of user details to be modified      | String     | Yes                               | String     | Yes      |  
+##### Response
+Status codes: `200,400,501`  
+Example:  
+`code: 200 OK`   
+Userid U0018
+[ { _id: 5a249497242af615349f6ea8,
+    name: 'siddhartha  k',
+    email: 'siddhartha.hprs@gmail.com',
+    location: 'Gainesville',
+    hometown: 'Gainesville',
+    language: 'United States',
+    birthday: '2017-12-03',
+    gender: 'male',
+    bio: 'this is bio',
+    password: '$2a$10$6BPTfb.hZaaf.qm0ogCw1.UWuN4LX5WfrIkJQZKpdyfOFhevvLBje',
+    userId: 'U0018' } ]
