@@ -1,8 +1,10 @@
 ## Packages and API used
-1. [bcrypt Encryption Decryptiontion](#bcrypt)  
-2. [NodeMailer](#NodeMailer)  
-3. [UUID](#UUID)  
-4. [Jsonwebtoken](#Jsonwebtoken)
+1. [Description](##Description)  
+2. [Installation](##Installation)  
+3. [API calls using the Package](##API calls using the Package)  
+4. [Code Snippet](##Code Snippet)
+5.[Database Insertion](##Database Insertion)
+6.[Reference](##Reference)
 
 # bcrypt
 
