@@ -1,7 +1,7 @@
 ## Packages and API used
 1. [Description](##Description)  
 2. [Installation](##Installation)  
-3. [API calls using the Package](##API calls using the Package)  
+3. [API](##API)  
 4. [Code Snippet](##Code Snippet)
 5. [Database Insertion](##Database Insertion)
 6. [Reference](##Reference)
@@ -25,7 +25,7 @@ npm install bcrypt
 
 This bycrypt API is used in our project in order to store the passwords in Mongo DB during sign up and reset password API calls
 
-## API calls using the Package
+## API 
 
  /users/signup  In order to compute hash and use salt function and encrypt the password
  /users/reset/:token  In order to accept the new password and encrypt it
