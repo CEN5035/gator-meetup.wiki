@@ -21,7 +21,7 @@ We have another API call which takes the newly enterd field in the text box upon
 ###### Fields  
 |Key          | Description           | Type       | Required |
 |---          | -----------           | :---:      | :------: |
-|  New Value   | Newly enterded value corresponding database    | String     | Yes      | 
+|  New Value   | Newly entered value corresponding to the edit feild | String     | Yes      | 
 
 
 ##### Response
