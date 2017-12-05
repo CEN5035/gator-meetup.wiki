@@ -11,6 +11,7 @@
 * [Check Login](#logincheck)  
 * [UUID API](#UUID-API)  
 * [Token Genaration API](#Token-Genaration--API-calls-UUID)  
+* [JSON Web Tokens](JSON-WEB-TOKEN)  
 # API Documenation
 ## Search meetups
 ##### Endpoint
