@@ -45,7 +45,7 @@ This bycrypt API is used in our project in order to store the passwords in Mongo
                                 })
 							
 
-###/users/reset/:token 							
+##/users/reset/:token 							
   var salt = bcrypt.genSaltSync(10);
   newUser.password = bcrypt.hashSync(newUser.password, salt);
 ## Reference
