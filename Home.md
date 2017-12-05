@@ -4,6 +4,6 @@ Welcome to the gator-meetup wiki!
 2. [Frontend Documentation](frontend-documentation)
 3. [Database Schema](Database-Schema)
 4. [Connecting to the MongoDB server](Connecting-to-the-MongoDB-server) 
-5.Settings Page(Settings Page)
+
 
 
