@@ -81,5 +81,12 @@ Table Name: `users`
 ## Installation
 ##### npm install uuid
 
+A universal unique identifier (UUID) is a standard of generating identifiers, standardized by the Open Software Foundation (OSF).
+
+
+## Description
+The intent of UUIDs is to be able to generate unique identifiers in a distributed system without central coordination point. Version 4 UUID is meant for generating UUIDs from truly-random or pseudo-random numbers.
+
+
 More information can be obtained from https://www.npmjs.com/package/node-uuid-v4
 
