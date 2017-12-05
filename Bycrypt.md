@@ -19,7 +19,7 @@ npm install bcrypt
    const saltRounds = 10;
    const myPlaintextPassword = 's0/\/\P4$$w0rD';
    const someOtherPlaintextPassword = 'not_bacon';
-##### Usage in our project
+## Usage in our project
 
 This bycrypt API is used in our project in order to store the passwords in Mongo DB during sign up and reset password API calls
 
@@ -31,7 +31,7 @@ This bycrypt API is used in our project in order to store the passwords in Mongo
 
  ## Code Snippet
  
- ###/users/signup
+ ##/users/signup
   bcrypt.genSalt(10, function (err, salt) {
                         bcrypt.hash(password, salt, function (err, hash) {
 
@@ -43,8 +43,8 @@ This bycrypt API is used in our project in order to store the passwords in Mongo
                                 })
 							
 
-###/users/reset/:token 							
+## /users/reset/:token 							
   var salt = bcrypt.genSaltSync(10);
   newUser.password = bcrypt.hashSync(newUser.password, salt);
-###Reference
+## Reference
 More information can be obtained from https://www.npmjs.com/package/bcrypt
