@@ -1,6 +1,7 @@
 # Table Index
 1. [meetup](#meetup-table)
 2. [users](#users-table)
+3. [Token](#token-table)
 
 ## Meetup Table
 Table Name: `meetup`  
@@ -33,5 +34,10 @@ Table Name: `users`
 | bio       | Short biography about the user           | String      | No      | 
 | password       | Encrypted password           | String      | Yes      | 
 
-
-
+## Users Table
+Table Name: `tokens`  
+#### Table structure  
+|Key          | Description                          | Type     | Required |
+|---          | -----------                          | :---:    | :------: |
+| userid| User ID 4 digit unique value| String   | Yes      | 
+| token| A ranadom generated token value          | String   | Yes      | 
