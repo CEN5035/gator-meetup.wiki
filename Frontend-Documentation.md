@@ -27,13 +27,13 @@
 
 ## Change Settings  
 1. [Login](#login) if you haven't already  
-2. Click the <kbd> Settings <kbd> button on the top right of the UI  
+2. Click the <kbd> Settings </kbd> button on the top right of the UI  
 3. Click on the edit button near the field that you need to edit
 4. Enter the new value  
 5. Save Changes
 
 ## Forgot Password
-1.Click on [Forgot](#forgot) link on in the login page<br/>
+1.Click on Forgot link on in the login page<br/>
 2.Enter the registered email address.<br/>
 3.Click on <kbd> Forgot Password </kbd> button<br/>
 4. Check the mail <br/>
