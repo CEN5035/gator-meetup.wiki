@@ -5,7 +5,7 @@
 4. [User Manual](#UserManual)  
 5. [Packages Used](#packages)
 
-##desc
+## desc
 
 This page enables the user to login to the Gator MeetUp Page
 
@@ -27,7 +27,7 @@ Example:
 `code: 200 OK`   
 
 
-##table
+## table
 Table Name: `users`  
 #### Table structure  
 
@@ -40,12 +40,12 @@ Table Name: `users`
 
 
 
-##UserManual
+## UserManual
  
 1. Input `User Email Address` and `Password` minimum of 6 length.
 2. Click on <kbd> Login </login> Button
 
-#packages
+## packages
 #### JSON Web Token  
 
 In order to transport the password securely from the forms  to backend  Jsonwebtoken for auth token  is being used
