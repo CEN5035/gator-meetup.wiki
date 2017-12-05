@@ -7,7 +7,7 @@
 * [Signup](#signup)
 * [Login](#login)
 * [Forgot Password](#forgot)
-
+* [Setting Page ](#setting)
 # API Documenation
 ## Search meetups
 ##### Endpoint
