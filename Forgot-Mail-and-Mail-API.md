@@ -16,9 +16,9 @@ This API call will enable the user to reset the password. Upon entering valid re
 
 The mail is generated from  noreplygatormeetup@gmail.com email id to the user . Upon clicking the URL in the mail the API calls  reset/:token   API
 ##### Endpoint
-   /users/signup 
+   /users/forgot 
 ##### Method
-    GET  
+    POST  
 ###### Fields  
 |Key          | Description           | Type       | Required |
 |---          | -----------           | :---:      | :------: |
