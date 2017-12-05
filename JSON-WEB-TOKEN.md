@@ -1,4 +1,4 @@
-## Packages and API used
+## Index
 1. [Description](#Description)  
 2. [Installation](#Installation)  
 3. [API calls using package](#API-calls-using-package)  
