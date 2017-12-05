@@ -1,8 +1,8 @@
 ## Index
 1. [Description](#Description)  
 2. [API Calls](#API)  
-3. [Data Base Details](#Table Details)  
-4. [User Manual](#UserManual)  
+3. [Data Base Details](#Tables)  
+4. [User Manual](#Manual)  
 5. [Packages Used](#Packages)
 
 ## Description
@@ -27,7 +27,7 @@ Example:
 `code: 200 OK`   
 
 
-## Table Details
+## Tables
 Table Name: `users`  
 #### Table structure  
 
@@ -40,12 +40,12 @@ Table Name: `users`
 
 
 
-## UserManual
+## Manual
  
 1. Input `User Email Address` and `Password` minimum of 6 length.
 2. Click on <kbd> Login </login> Button
 
-## packages
+## Packages Used
 #### JSON Web Token  
 
 In order to transport the password securely from the forms  to backend  Jsonwebtoken for auth token  is being used
