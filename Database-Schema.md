@@ -3,7 +3,7 @@
 2. [users](#users-table)
 
 ## Meetup Table
-Table Name: `meetup1`  
+Table Name: `meetup`  
 #### Table structure  
 |Key          | Description                          | Type     | Required |
 |---          | -----------                          | :---:    | :------: |
