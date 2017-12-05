@@ -35,9 +35,9 @@
 ## Forgot Password
 1.Click on [Forgot](#forgot) link on in the login page
 2.Enter the registered email address.
-3.Click on <kbd> Forgot Password <kbd> button
+3.Click on <kbd> Forgot Password </kbd> button
 4. Check the mail 
 5.Click on the link of Forgot Password
 6.Enter the new Password
-7.Click on <kbd> Reset Password <kbd> button
+7.Click on <kbd> Reset Password </kbd> button
 8.Login with new Password
