@@ -34,7 +34,7 @@ This bycrypt API is used in our project in order to store the passwords in Mongo
  ## Code Snippet
  
  ### /users/signup
-  ####bcrypt.genSalt(10, function (err, salt) {
+  bcrypt.genSalt(10, function (err, salt) {
                         bcrypt.hash(password, salt, function (err, hash) {
 
                             db.collection('users')
@@ -46,7 +46,7 @@ This bycrypt API is used in our project in order to store the passwords in Mongo
 							
 
 ### /users/reset/:token 							
-  ####var salt = bcrypt.genSaltSync(10);
+  var salt = bcrypt.genSaltSync(10);
   newUser.password = bcrypt.hashSync(newUser.password, salt);
 ## Reference
 More information can be obtained from https://www.npmjs.com/package/bcrypt
