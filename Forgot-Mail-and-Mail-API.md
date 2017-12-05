@@ -59,19 +59,19 @@ Table Name: `users`
 
 The API provides following feautures
 
-•A single module with zero dependencies – code is easily auditable, as there are no dark corners
-•Heavy focus on security, no-one likes RCE vulnerabilities
-•Unicode support to use any characters, including emoji 💪
-•Windows support – you can install it with npm on Windows just like any other module, there are no compiled dependencies. Use it hassle free from Azure or from your Windows box
-•Use HTML content, as well as plain text alternative
-•Add Attachments to messages
+•A single module with zero dependencies – code is easily auditable, as there are no dark corners<br/>
+•Heavy focus on security, no-one likes RCE vulnerabilities<br/>
+•Unicode support to use any characters, including emoji 💪<br/>
+•Windows support – you can install it with npm on Windows just like any other module, there are no compiled dependencies. <br/>Use it hassle free from Azure or from your Windows box<br/>
+•Use HTML content, as well as plain text alternative<br/>
+•Add Attachments to messages<br/>
 
 
 ## Installation
 ##### npm install nodemailer --save
 
 
-Encryption : In order to store password in database and to provide security we are using encryption and decryption algorithms so passwords remain hidden
+
 More information can be obtained from https://nodemailer.com/about/
 
 Note Here the Nodemailer is being configured with Gmail . The subject line, body, content and attachments are also sent .
