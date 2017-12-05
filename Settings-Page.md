@@ -10,7 +10,7 @@ Settings page enables user to modify the details like Email address, Name, Date 
 ## API
 
 
-This Page contains two API calls in which one API called is made whenever the /settings pages is loaded here we have an AJAX call that ppulateds a;; the logged in user details from he database .
+This Page contains two API calls in which one API called is made whenever the /settings pages is loaded here we have an AJAX call that populates the logged in user details from he database .
 We have another API call which takes the newly enterd field in the text box upon update click in the edit link.
 
 
