@@ -1,11 +1,11 @@
 ## Index
-1. [Description](#desc)  
+1. [Description](#Description)  
 2. [API Calls](#API)  
-3. [Data Base Details](#table)  
+3. [Data Base Details](#Table Details)  
 4. [User Manual](#UserManual)  
-5. [Packages Used](#packages)
+5. [Packages Used](#Packages)
 
-## desc
+## Description
 
 This page enables the user to login to the Gator MeetUp Page
 
@@ -27,7 +27,7 @@ Example:
 `code: 200 OK`   
 
 
-## table
+## Table Details
 Table Name: `users`  
 #### Table structure  
 
