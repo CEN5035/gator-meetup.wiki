@@ -28,10 +28,12 @@ This bycrypt API is used in our project in order to store the passwords in Mongo
  /users/signup  In order to compute hash and use salt function and encrypt the password
  /users/reset/:token  In order to accept the new password and encrypt it
  
+ 
+ 
 
  ## Code Snippet
  
- ## /users/signup
+ ### /users/signup
   bcrypt.genSalt(10, function (err, salt) {
                         bcrypt.hash(password, salt, function (err, hash) {
 
@@ -43,8 +45,27 @@ This bycrypt API is used in our project in order to store the passwords in Mongo
                                 })
 							
 
-## /users/reset/:token 							
+###/users/reset/:token 							
   var salt = bcrypt.genSaltSync(10);
   newUser.password = bcrypt.hashSync(newUser.password, salt);
 ## Reference
 More information can be obtained from https://www.npmjs.com/package/bcrypt
+
+
+
+##Database Insertion
+birthday
+:
+"May 5, 1992"
+gender
+:
+"Male"
+bio
+:
+"nothing"
+password
+:
+"$2a$10$7kGeNWu2hP/LEBoQnBYzzuCvjYmRNYYqkEr2FNIkYREBhGzzK9rp."
+userId
+:
+"U2"
