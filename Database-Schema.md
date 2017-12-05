@@ -31,7 +31,7 @@ Table Name: `users`
 | birthday | Date of birth of user | String | Yes       | 
 | gender    | Gender of user              | String   | No      | 
 | bio       | Short biography about the user           | String      | No      | 
-| password       | Encrypted password           | Int      | Yes      | 
+| password       | Encrypted password           | String      | Yes      | 
 
 
 
