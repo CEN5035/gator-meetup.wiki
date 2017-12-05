@@ -5,7 +5,6 @@ Welcome to the gator-meetup wiki!
 3. [Database Schema](Database-Schema)
 4. [Connecting to the MongoDB server](Connecting-to-the-MongoDB-server) 
 5. [Bycrypt](Bycrypt)
-6. [JSON Web Tokens](JSON-WEB-TOKEN)
 
 
 
