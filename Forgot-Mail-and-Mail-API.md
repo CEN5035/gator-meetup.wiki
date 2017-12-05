@@ -47,7 +47,11 @@ Table Name: `users`
 ## Manual
  
 1. Input a valid registerd `Email Id` .
-2. Click on <kbd> Sign Up </kbd> Button
+2. Click on <kbd> Forgot Password Link </kbd> Button
+3. Go to the Email
+4. Click on the URL
+5. Enter new Password
+6. Re Login in the website.
 
 ## Packages Used
 #### Nodemailer is a module for Node.js applications to allow easy as cake email sending.
@@ -68,6 +72,6 @@ The API provides following feautures
 
 
 Encryption : In order to store password in database and to provide security we are using encryption and decryption algorithms so passwords remain hidden
-More information can be obtained from https://www.npmjs.com/package/bcryptjs
+More information can be obtained from https://nodemailer.com/about/
 
 Note Here the Nodemailer is being configured with Gmail . The subject line, body, content and attachments are also sent .
