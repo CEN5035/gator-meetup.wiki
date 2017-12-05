@@ -1,7 +1,7 @@
 # Table Index
 1. [meetup](#meetup-table)
 2. [users](#users-table)
-3. [tokens](#token-table)
+3. [tokens](#tokens-table)
 
 ## Meetup Table
 Table Name: `meetup`  
@@ -34,7 +34,7 @@ Table Name: `users`
 | bio       | Short biography about the user           | String      | No      | 
 | password       | Encrypted password           | String      | Yes      | 
 
-## tokens Table
+## tokens table
 Table Name: `tokens`  
 #### Table structure  
 |Key          | Description                          | Type     | Required |
