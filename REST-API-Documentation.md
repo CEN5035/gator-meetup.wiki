@@ -4,11 +4,13 @@
 * [Get all Meetups](#get-meetups)
 * [Search Nearby Meetup](#search-nearby-meetups)
 * [Get Meetup Details](#get-meetup-details)
-* [Signup](#signup)
+* [Signup](#Sign-Up-Documentation)
 * [Login](#login)
 * [Forgot Password](#forgot)
 * [Setting Page](#setting)
-* [Check Login](#logincheck)
+* [Check Login](#logincheck)  
+* [UUID API](#UUID-API)  
+* [Token Genaration API](#Token-Genaration--API-calls-UUID)  
 # API Documenation
 ## Search meetups
 ##### Endpoint
